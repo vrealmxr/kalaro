@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalaro</title>
+<meta name="claude:search" content="Ιστότοπος προϊόντος για το Kalaro, έναν AI βοηθό αγορών για τα e-shop σούπερ μάρκετ: καλάθι με budget, συνταγές και διατροφικά πλάνα, έλεγχος αλλεργιών, λίστα από φωτογραφία ή Excel, υπενθυμίσεις για ό,τι τελειώνει και πληροφορίες προϊόντων. Πολυσέλιδο site σε στυλ Apple με scroll animations, κινούμενο κινητό και διαδραστικό demo. Landing page, product site, SaaS marketing.">
+<meta name="description" content="Το Kalaro φτιάχνει το καλάθι του σούπερ μάρκετ για εσάς: με budget, συνταγές, διατροφικά πλάνα, έλεγχο αλλεργιών, λίστες από φωτογραφία και υπενθυμίσεις για ό,τι τελειώνει.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="gTom" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ff8a6b"/><stop offset=".45" stop-color="#ef3b24"/><stop offset="1" stop-color="#a81c10"/></radialGradient>
+    <radialGradient id="gLem" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#fff6b8"/><stop offset=".5" stop-color="#ffd43b"/><stop offset="1" stop-color="#d99a00"/></radialGradient>
+    <radialGradient id="gGar" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f1ead9"/><stop offset="1" stop-color="#cbbfa5"/></radialGradient>
+    <linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6cc04a"/><stop offset="1" stop-color="#2d7a2b"/></linearGradient>
+    <linearGradient id="gOlv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8aa05a"/><stop offset="1" stop-color="#4b5f2a"/></linearGradient>
+    <radialGradient id="gOli" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#7d8a4a"/><stop offset=".55" stop-color="#3b4222"/><stop offset="1" stop-color="#1e2210"/></radialGradient>
+    <radialGradient id="gFood" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></radialGradient>
+    <linearGradient id="gTub" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9edf2"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd6de"/></linearGradient>
+  </defs>
+  <symbol id="logo" viewBox="0 0 32 32"><path d="M9.5 13a6.5 6.5 0 0 1 13 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M3.5 13h25l-2.7 11.3A4 4 0 0 1 21.9 27.5H10.1a4 4 0 0 1-3.9-3.2z" fill="#ef3b24"/><circle cx="22.5" cy="8" r="2.6" fill="#ffd43b"/></symbol>
+  <symbol id="tomato" viewBox="0 0 120 120"><ellipse cx="60" cy="112" rx="38" ry="6" fill="#000" opacity=".12"/><path d="M60 22c28 0 50 18 50 44s-22 44-50 44S10 92 10 66s22-44 50-44z" fill="url(#gTom)"/><ellipse cx="40" cy="48" rx="13" ry="8" fill="#fff" opacity=".35" transform="rotate(-30 40 48)"/><path d="M60 30l7-13 2 14 14-6-9 12 15 3-17 4-12-6-12 6-17-4 15-3-9-12 14 6 2-14z" fill="#3f8a2e"/><path d="M60 30v-14" stroke="#2f6b22" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="lemon" viewBox="0 0 140 100"><ellipse cx="70" cy="94" rx="44" ry="5" fill="#000" opacity=".1"/><path d="M14 50c0-22 26-38 56-38s56 16 56 38-26 38-56 38S14 72 14 50z" fill="url(#gLem)"/><path d="M14 50c-6 0-9-3-9-6M126 50c6 0 9 3 9 6" stroke="#e0a800" stroke-width="8" stroke-linecap="round"/><ellipse cx="48" cy="34" rx="18" ry="6" fill="#fff" opacity=".45" transform="rotate(-12 48 34)"/></symbol>
+  <symbol id="garlic" viewBox="0 0 110 120"><ellipse cx="55" cy="113" rx="32" ry="5" fill="#000" opacity=".1"/><path d="M55 8c4 10 4 18 8 26 20 8 36 26 36 46 0 20-20 30-44 30S11 100 11 80c0-20 16-38 36-46 4-8 4-16 8-26z" fill="url(#gGar)"/><path d="M55 36c-10 16-12 46-4 72M55 36c10 16 12 46 4 72M44 40c-18 14-22 40-14 62M66 40c18 14 22 40 14 62" fill="none" stroke="#cdbf9f" stroke-width="2"/><ellipse cx="36" cy="66" rx="7" ry="14" fill="#fff" opacity=".6"/></symbol>
+  <symbol id="olive" viewBox="0 0 200 110"><path d="M6 80C60 70 120 50 194 20" stroke="#6b5a3a" stroke-width="4" fill="none" stroke-linecap="round"/><g fill="url(#gOlv)"><ellipse cx="44" cy="58" rx="26" ry="7" transform="rotate(-35 44 58)"/><ellipse cx="70" cy="86" rx="26" ry="7" transform="rotate(25 70 86)"/><ellipse cx="104" cy="36" rx="28" ry="7" transform="rotate(-40 104 36)"/><ellipse cx="128" cy="62" rx="26" ry="7" transform="rotate(30 128 62)"/><ellipse cx="164" cy="16" rx="24" ry="6" transform="rotate(-25 164 16)"/></g><ellipse cx="92" cy="74" rx="11" ry="15" fill="url(#gOli)" transform="rotate(-20 92 74)"/><ellipse cx="150" cy="44" rx="10" ry="14" fill="url(#gOli)" transform="rotate(-20 150 44)"/><ellipse cx="88" cy="68" rx="3" ry="5" fill="#fff" opacity=".4"/></symbol>
+  <symbol id="basil" viewBox="0 0 120 120"><path d="M20 104C14 60 40 18 100 14c4 52-26 92-80 90z" fill="url(#gLeaf)"/><path d="M22 102C40 74 64 46 98 16M40 80c8 0 18-2 26-6M54 62c8 0 16-2 24-6M34 92c-4-10-4-18 0-26M50 72c-4-8-4-16 0-22" fill="none" stroke="#1f5a1f" stroke-width="2.4" stroke-linecap="round" opacity=".7"/><path d="M36 60c10-20 30-34 52-40" stroke="#fff" stroke-width="4" opacity=".25" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="plate" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="#fbfaf6"/><circle cx="100" cy="100" r="92" fill="none" stroke="#e4e1d8" stroke-width="3"/><circle cx="100" cy="100" r="70" fill="#f1eee6"/><path d="M54 102c0-26 20-46 48-46s48 20 48 44-22 46-50 46-46-18-46-44z" fill="currentColor"/><path d="M54 102c0-26 20-46 48-46s48 20 48 44-22 46-50 46-46-18-46-44z" fill="url(#gFood)"/><g fill="#4f9a35"><ellipse cx="80" cy="82" rx="7" ry="3.5" transform="rotate(-30 80 82)"/><ellipse cx="122" cy="90" rx="7" ry="3.5" transform="rotate(40 122 90)"/><ellipse cx="96" cy="126" rx="6" ry="3" transform="rotate(10 96 126)"/><ellipse cx="132" cy="120" rx="5" ry="2.5" transform="rotate(-50 132 120)"/></g><g fill="#fff" opacity=".65"><circle cx="104" cy="98" r="4"/><circle cx="74" cy="110" r="3"/><circle cx="114" cy="72" r="3"/></g></symbol>
+  <symbol id="tub" viewBox="0 0 140 150"><ellipse cx="70" cy="142" rx="50" ry="7" fill="#000" opacity=".12"/><path d="M18 40h104l-10 92a8 8 0 0 1-8 7H36a8 8 0 0 1-8-7z" fill="url(#gTub)"/><path d="M22 74h96l-3 30H25z" fill="#1d5fa8"/><text x="70" y="95" text-anchor="middle" font-family="Inter Tight,Arial" font-weight="800" font-size="16" fill="#fff">2%</text><rect x="12" y="28" width="116" height="16" rx="6" fill="#f3f5f8"/><rect x="12" y="28" width="116" height="6" rx="3" fill="#fff"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7zM19 15l1 2.6 2.6 1-2.6 1L19 22l-1-2.4-2.6-1 2.6-1z" fill="currentColor"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><path d="M3 4h2.4l2.2 11h10.6l2-8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></symbol>
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><path d="M4 8h3l1.6-2.5h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.6-3.4 8.2-8 9-4.6-.8-8-4.4-8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#home" aria-label="Kalaro, αρχική"><svg><use href="#logo"/></svg><span>kalaro</span></a>
+    <nav class="links" id="links" aria-label="Κύρια πλοήγηση">
+      <a href="#leitourgies">Λειτουργίες</a>
+      <a href="#souper-market">Για σούπερ μάρκετ</a>
+      <a href="#asfaleia">Ασφάλεια</a>
+      <a href="#etaireia">Εταιρεία</a>
+      <a class="btn btn-p sm only-m" href="#epikoinonia">Ζητήστε demo</a>
+    </nav>
+    <a class="btn btn-p sm only-d" href="#epikoinonia">Ζητήστε demo</a>
+    <button class="burger" id="burger" aria-label="Μενού" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="app">
+
+<!-- ============================== HOME ============================== -->
+<article class="page" id="p-home" data-title="Kalaro · Ο AI βοηθός για τα ψώνια του σούπερ μάρκετ">
+
+  <section class="hero" id="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-copy wrap">
+      <p class="kicker hero-in">Ο AI βοηθός για τα ψώνια του σούπερ μάρκετ</p>
+      <h1 class="display hero-in">Πείτε τι χρειάζεστε.<br><span class="mute">Το καλάθι είναι έτοιμο.</span></h1>
+      <p class="lead hero-in">Budget, συνταγές, διατροφικά πλάνα, αλλεργίες, λίστες από φωτογραφία και υπενθυμίσεις για ό,τι τελειώνει. Όλα σε έναν βοηθό, μέσα στο e-shop του σούπερ μάρκετ.</p>
+      <div class="cta hero-in">
+        <a class="btn btn-p" href="#epikoinonia">Ζητήστε demo</a>
+        <a class="btn btn-g" href="#leitourgies">Δοκιμάστε το <svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-stage" id="heroStage">
+      <svg class="fruit f1" data-speed="-0.5"><use href="#tomato"/></svg>
+      <svg class="fruit f2" data-speed="-0.25"><use href="#lemon"/></svg>
+      <svg class="fruit f3" data-speed="-0.7"><use href="#basil"/></svg>
+      <svg class="fruit f4" data-speed="-0.35"><use href="#garlic"/></svg>
+      <svg class="fruit f5" data-speed="-0.6"><use href="#olive"/></svg>
+      <svg class="fruit f6" data-speed="-0.9"><use href="#tomato"/></svg>
+      <div class="phone" id="heroPhone">
+        <div class="island"></div>
+        <div class="screen">
+          <div class="sbar"><span>10:24</span><span class="sig"></span></div>
+          <div class="shop"><b>Το σούπερ μάρκετ σας</b><span class="cartb"><svg><use href="#cart"/></svg><i>12</i></span></div>
+          <div class="search"><svg><use href="#spark"/></svg>Ρωτήστε τον βοηθό…</div>
+          <p class="disc">Μιλάτε με ψηφιακό βοηθό AI</p>
+          <div class="msg u">Μουσακάς για 6, έως €35</div>
+          <div class="msg a wide">
+            <div class="rc"><svg class="rc-plate" style="color:#b5542a"><use href="#plate"/></svg><div><b>Μουσακάς</b><small>6 μερίδες · 2 ώρες</small></div></div>
+            <ul class="items" id="heroItems"></ul>
+            <p class="bline"><span>Σύνολο</span><b id="heroTotal"></b><span class="ok">μέσα στο budget</span></p>
+            <button class="addall" tabindex="-1">Προσθήκη όλων στο καλάθι</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band statement">
+    <div class="wrap narrow">
+      <p class="huge" data-split>Ένας βοηθός που ξέρει τι θα μαγειρέψετε, τι δεν τρώτε, τι σας τελειώνει και πόσα θέλετε να ξοδέψετε. Και γεμίζει το καλάθι σε δευτερόλεπτα.</p>
+    </div>
+    <div class="wrap fnav" id="fnav">
+      <a data-go="f1"><b>1</b>Budget</a><a data-go="f2"><b>2</b>Διατροφή</a><a data-go="f3"><b>3</b>Αλλεργίες</a><a data-go="f4"><b>4</b>Συνταγές</a><a data-go="f5"><b>5</b>Κάθε λίστα</a><a data-go="f6"><b>6</b>Προφίλ</a><a data-go="f7"><b>7</b>Προϊόντα</a>
+    </div>
+  </section>
+
+  <!-- F1 budget -->
+  <section class="band dark budget" id="f1">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Καλάθι με budget</p>
+        <h2 class="h1">«Εβδομάδα για 4 άτομα, έως €80.»<br><span class="mute">Έγινε.</span></h2>
+        <p class="lead">Ορίστε ποσό, άτομα και διάρκεια. Ο βοηθός συνθέτει ολόκληρο το καλάθι με τις τιμές του καταστήματος, κρατά το σύνολο πάντα μπροστά σας και προτείνει πού μπορείτε να γλιτώσετε.</p>
+      </div>
+      <div class="bud-grid">
+        <div class="bud-card" id="budCard">
+          <div class="bud-top"><span>Σύνολο</span><b id="budSum">€0,00</b><span class="of">από €80,00</span></div>
+          <div class="meter"><i id="budBar"></i><span class="cap" style="left:100%"></span></div>
+          <ul class="bud-list" id="budList"></ul>
+          <div class="swap" id="budSwap">
+            <p><b>Γλιτώστε €1,20</b>Φέτα ΠΟΠ 400 g → Φέτα ΠΟΠ, ετικέτα καταστήματος 400 g</p>
+            <div class="swap-a"><button tabindex="-1" class="yes">Αλλαγή</button><button tabindex="-1">Όχι</button></div>
+          </div>
+        </div>
+        <div class="bud-points">
+          <div class="pt" data-reveal><h3>Το σύνολο, πάντα ορατό</h3><p>Τιμή μονάδας σε κάθε προϊόν και σύνολο που ενημερώνεται με κάθε αλλαγή. Κανένα ποσό δεν σας ξεφεύγει.</p></div>
+          <div class="pt" data-reveal><h3>Οικονομία, με την έγκρισή σας</h3><p>Φθηνότερες εναλλακτικές και προσφορές της εβδομάδας εμφανίζονται ως προτάσεις. Εσείς αποφασίζετε τι αλλάζει.</p></div>
+          <div class="pt" data-reveal><h3>Ό,τι budget, ό,τι περίσταση</h3><p>Ψώνια εβδομάδας, τραπέζι για 10, φοιτητικό καλάθι μήνα ή πικνίκ για 2. Το ποσό το ορίζετε εσείς.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F2 diet -->
+  <section class="band story" id="f2" data-story>
+    <div class="wrap story-grid">
+      <div class="story-steps">
+        <div class="step" data-i="0">
+          <p class="kicker">Συνταγές και διατροφή</p>
+          <h2 class="h1">Ένα πλήρες πρόγραμμα φαγητού. Για τον δικό σας τρόπο διατροφής.</h2>
+          <p>Πρωινό, μεσημεριανό και βραδινό για όλη την εβδομάδα, με θερμίδες και μακροθρεπτικά ανά ημέρα. Ξεκινάμε από τη μεσογειακή.</p>
+        </div>
+        <div class="step" data-i="1">
+          <h2 class="h2">Χορτοφαγική, vegan ή χωρίς γλουτένη.</h2>
+          <p>Αλλάξτε είδος διατροφής και ο βοηθός ξαναγράφει όλη την εβδομάδα, με νέα υλικά και νέα λίστα.</p>
+        </div>
+        <div class="step" data-i="2">
+          <h2 class="h2">Πλούσια σε πρωτεΐνη, low carb ή κετογονική.</h2>
+          <p>Ορίστε στόχο θερμίδων ή πρωτεΐνης. Το πρόγραμμα προσαρμόζεται και όλα τα υλικά μπαίνουν στο καλάθι με ένα κλικ.</p>
+          <p class="fine">Τα πλάνα είναι γενικές προτάσεις και δεν αντικαθιστούν τη συμβουλή διαιτολόγου.</p>
+        </div>
+      </div>
+      <div class="story-vis">
+        <div class="plan sv" data-stage data-s="0" id="planStage"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F3 allergies -->
+  <section class="band soft allergy" id="f3">
+    <div class="wrap al-grid">
+      <div class="al-copy">
+        <p class="kicker">Έλεγχος αλλεργιών</p>
+        <h2 class="h1">Κάθε υλικό ελέγχεται.<br><span class="mute">Πριν μπει στο καλάθι.</span></h2>
+        <p class="lead">Δηλώστε μία φορά αλλεργίες και δυσανεξίες. Ο βοηθός ελέγχει κάθε προϊόν με τα αλλεργιογόνα της ετικέτας του και προτείνει κατάλληλη εναλλακτική, σε κάθε συνταγή και σε κάθε λίστα.</p>
+        <ul class="tags"><li>Γλουτένη</li><li>Ξηροί καρποί</li><li>Λακτόζη</li><li>Αυγό</li><li>Σουσάμι</li><li>Οστρακοειδή</li><li>Σόγια</li><li>και άλλα</li></ul>
+      </div>
+      <div class="al-card" id="alCard">
+        <div class="al-head">
+          <div><b>Κέικ πορτοκαλιού</b><small>Για το προφίλ σας</small></div>
+          <div class="al-prof"><span>Χωρίς γλουτένη</span><span>Χωρίς ξηρούς καρπούς</span></div>
+        </div>
+        <ul class="al-list" id="alList"></ul>
+        <p class="al-ok" id="alOk"><svg><use href="#check"/></svg>Η συνταγή ταιριάζει στο προφίλ σας</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- F4 recipes -->
+  <section class="hz" id="f4">
+    <div class="hz-head wrap">
+      <p class="kicker">Απεριόριστες συνταγές</p>
+      <h2 class="h1">Ό,τι κι αν θέλετε να μαγειρέψετε.<br><span class="mute">Με έτοιμη λίστα υλικών.</span></h2>
+    </div>
+    <div class="hz-track" id="hzTrack"></div>
+  </section>
+
+  <!-- F5 any list -->
+  <section class="band dark story" id="f5" data-story>
+    <div class="wrap story-grid">
+      <div class="story-steps">
+        <div class="step" data-i="0">
+          <p class="kicker">Από κάθε λίστα στο καλάθι</p>
+          <h2 class="h1">Φωτογραφίστε τη λίστα στο ψυγείο.</h2>
+          <p>Χειρόγραφη, τσαλακωμένη, με μουτζούρες. Ο βοηθός διαβάζει κάθε γραμμή και τη βρίσκει στο κατάστημα.</p>
+        </div>
+        <div class="step" data-i="1">
+          <h2 class="h2">Στείλτε το screenshot του μηνύματος.</h2>
+          <p>«Πάρε και καφέ και κάτι για γλυκό.» Ακόμη και ό,τι είναι αόριστο γίνεται πρόταση που εγκρίνετε.</p>
+        </div>
+        <div class="step" data-i="2">
+          <h2 class="h2">Ανεβάστε το Excel.</h2>
+          <p>Λίστες για το γραφείο, την κατασκήνωση ή το μαγαζί, με ποσότητες. Excel, CSV, PDF ή απλό κείμενο.</p>
+        </div>
+      </div>
+      <div class="story-vis">
+        <div class="lists sv" data-stage data-s="0" id="listStage"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F6 profile -->
+  <section class="band olive prof" id="f6">
+    <div class="wrap pr-grid">
+      <div>
+        <p class="kicker">Προφίλ που μαθαίνει</p>
+        <h2 class="h1">Ξέρει πότε σας τελειώνει το γάλα.<br><span class="mute">Πριν το ξέρετε εσείς.</span></h2>
+        <p class="lead">Κάθε πελάτης έχει το δικό του προφίλ. Με τον καιρό ο βοηθός μαθαίνει τον ρυθμό με τον οποίο καταναλώνετε τα βασικά και σας θυμίζει να ελέγξετε αν τελειώνουν, για να μην ξεχάσετε τίποτα στην επόμενη παραγγελία.</p>
+        <ul class="ticks light">
+          <li><svg><use href="#check"/></svg>Μαθαίνει από τις παραγγελίες σας, όχι από ερωτηματολόγια.</li>
+          <li><svg><use href="#check"/></svg>Θυμάται προτιμήσεις, μάρκες, αλλεργίες και είδος διατροφής.</li>
+          <li><svg><use href="#check"/></svg>Βλέπετε, διορθώνετε ή διαγράφετε το προφίλ όποτε θέλετε.</li>
+        </ul>
+      </div>
+      <div class="pr-vis" id="prVis">
+        <div class="notif" id="notif">
+          <span class="n-ic"><svg><use href="#bell"/></svg></span>
+          <div><b>Το γάλα μάλλον τελειώνει αύριο</b><p>Συνήθως αγοράζετε κάθε 3 ημέρες. Να το προσθέσω στην παραγγελία;</p><div class="n-a"><button tabindex="-1" class="yes">Προσθήκη</button><button tabindex="-1">Το έχω</button></div></div>
+        </div>
+        <div class="stock">
+          <p class="st-t">Τα βασικά σας</p>
+          <div id="stockRows"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F7 product info -->
+  <section class="band pinfo" id="f7">
+    <div class="wrap pi-grid">
+      <div class="pi-card" id="piCard">
+        <div class="pi-top">
+          <svg class="pi-img"><use href="#tub"/></svg>
+          <div><b>Γιαούρτι στραγγιστό 2%, 1 kg</b><small>€4,29 · €4,29/kg</small><span class="stockok">Διαθέσιμο</span></div>
+        </div>
+        <p class="pi-l">Διατροφική αξία ανά 100 g</p>
+        <div class="nut" id="nutRows"></div>
+        <div class="pi-cols">
+          <div><p class="pi-l">Συστατικά</p><p>Παστεριωμένο <b>γάλα</b> αγελάδας, καλλιέργεια γιαουρτιού.</p></div>
+          <div><p class="pi-l">Αλλεργιογόνα</p><p>Περιέχει <b>γάλα</b>.</p></div>
+          <div><p class="pi-l">Προέλευση</p><p>Ελλάδα</p></div>
+          <div><p class="pi-l">Διατήρηση</p><p>Στο ψυγείο, 2–4 °C</p></div>
+        </div>
+        <div class="msg u">Πόση πρωτεΐνη έχει ένα μπολάκι 200 g;</div>
+        <div class="msg a">Περίπου 18 g: 9 g ανά 100 g, σύμφωνα με τη διατροφική δήλωση του προϊόντος.</div>
+      </div>
+      <div>
+        <p class="kicker">Πληροφορίες για κάθε προϊόν</p>
+        <h2 class="h1">Ρωτήστε ό,τι θέλετε για οποιοδήποτε προϊόν.</h2>
+        <p class="lead">Συστατικά, αλλεργιογόνα, διατροφική αξία, προέλευση, τρόπος διατήρησης, σύγκριση με παρόμοια. Οι απαντήσεις έρχονται από τα επίσημα στοιχεία του προϊόντος, με σύνδεσμο στη σελίδα του.</p>
+        <a class="link" href="#leitourgies">Δείτε όλες τις λειτουργίες <svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- where -->
+  <section class="band dark where">
+    <div class="wrap">
+      <div class="sec-head c">
+        <p class="kicker">Μέσα στο e-shop σας</p>
+        <h2 class="h1">Με το σήμα του σούπερ μάρκετ.<br>Στο site και στην εφαρμογή.</h2>
+        <p class="lead">Το Kalaro ενσωματώνεται στο e-shop της αλυσίδας, στη γραμμή αναζήτησης, εκεί που ψάχνει ήδη ο πελάτης. Χρώματα, όνομα και κανόνες προσαρμόζονται στο δικό σας brand.</p>
+      </div>
+      <div class="brands" id="brands">
+        <div class="mini" style="--b:#e30613"><div class="mh"><b>Market Α</b><svg><use href="#cart"/></svg></div><div class="ms"><svg><use href="#spark"/></svg>Τι θα μαγειρέψουμε σήμερα;</div><div class="mb"></div><div class="mb s"></div></div>
+        <div class="mini" style="--b:#0a7d3e"><div class="mh"><b>Market Β</b><svg><use href="#cart"/></svg></div><div class="ms"><svg><use href="#spark"/></svg>Φτιάξε μου καλάθι έως €50</div><div class="mb"></div><div class="mb s"></div></div>
+        <div class="mini" style="--b:#1d4fa0"><div class="mh"><b>Market Γ</b><svg><use href="#cart"/></svg></div><div class="ms"><svg><use href="#spark"/></svg>Ανέβασε τη λίστα σου</div><div class="mb"></div><div class="mb s"></div></div>
+      </div>
+      <p class="c"><a class="link light" href="#souper-market">Για σούπερ μάρκετ <svg><use href="#arrow"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="band final tomato">
+    <div class="wrap c">
+      <h2 class="display sm" data-split>Τα ψώνια της εβδομάδας. Σε ένα λεπτό.</h2>
+      <p class="lead">Δείτε το Kalaro να δουλεύει με τον κατάλογο του δικού σας καταστήματος.</p>
+      <div class="cta c"><a class="btn btn-w" href="#epikoinonia">Ζητήστε demo</a><a class="btn btn-gw" href="#leitourgies">Όλες οι λειτουργίες</a></div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================== FEATURES ============================== -->
+<article class="page" id="p-leitourgies" hidden data-title="Λειτουργίες · Kalaro">
+  <section class="sub-hero band">
+    <div class="wrap">
+      <p class="kicker">Λειτουργίες</p>
+      <h1 class="display">Επτά δουλειές.<br><span class="mute">Ένας βοηθός.</span></h1>
+      <p class="lead">Δοκιμάστε τον. Διαλέξτε ένα αίτημα, γράψτε το δικό σας ή ανεβάστε μια λίστα σε αρχείο κειμένου ή CSV.</p>
+    </div>
+  </section>
+
+  <section class="band demo">
+    <div class="wrap demo-grid">
+      <div class="demo-ctl">
+        <h2 class="h2">Διαλέξτε ένα αίτημα</h2>
+        <div class="chips" id="demoChips" role="group" aria-label="Παραδείγματα αιτημάτων"></div>
+        <form class="demo-form" id="demoForm">
+          <label for="demoIn">Ή γράψτε το δικό σας</label>
+          <div class="in-row"><input id="demoIn" type="text" placeholder="π.χ. φακές για 3" autocomplete="off"><button class="btn btn-p sm" type="submit">Αποστολή</button></div>
+        </form>
+        <label class="upl" for="demoFile"><svg><use href="#cam"/></svg><span><b>Ανεβάστε λίστα</b>Αρχείο .txt ή .csv, μία γραμμή ανά είδος</span></label>
+        <input id="demoFile" type="file" accept=".txt,.csv,text/plain,text/csv" hidden>
+        <p class="sample-note">Ενδεικτικά προϊόντα και τιμές.</p>
+      </div>
+      <div class="demo-vis">
+        <div class="phone big">
+          <div class="island"></div>
+          <div class="screen">
+            <div class="sbar"><span>12:30</span><span class="sig"></span></div>
+            <div class="shop"><b>Το σούπερ μάρκετ σας</b><span class="cartb" id="demoCart"><svg><use href="#cart"/></svg><i id="demoCnt">0</i></span></div>
+            <p class="disc">Μιλάτε με ψηφιακό βοηθό AI</p>
+            <div class="chat live" id="demoChat"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band feats">
+    <div class="wrap">
+      <div class="feat" data-reveal>
+        <div class="feat-art l"><svg><use href="#lemon"/></svg><span class="fn">1</span></div>
+        <div><p class="kicker">Καλάθι με budget</p><h2 class="h2">Το ποσό το ορίζετε εσείς.</h2><p>Πείτε πόσα θέλετε να ξοδέψετε, για πόσα άτομα και για πόσες ημέρες. Ο βοηθός φτιάχνει ολόκληρο το καλάθι με τις τρέχουσες τιμές και προσφορές του καταστήματος, δείχνει πάντα το σύνολο και προτείνει φθηνότερες εναλλακτικές που εγκρίνετε μία μία.</p></div>
+      </div>
+      <div class="feat rev" data-reveal>
+        <div class="feat-art o"><svg><use href="#olive"/></svg><span class="fn">2</span></div>
+        <div><p class="kicker">Συνταγές και πλήρης διατροφή</p><h2 class="h2">Πρόγραμμα εβδομάδας για κάθε τρόπο διατροφής.</h2><p>Μεσογειακή, χορτοφαγική, vegan, χωρίς γλουτένη, πλούσια σε πρωτεΐνη, low carb, κετογονική. Τρία γεύματα την ημέρα, θερμίδες και μακροθρεπτικά, ποικιλία χωρίς επαναλήψεις και όλα τα υλικά σε μία λίστα.</p></div>
+      </div>
+      <div class="feat" data-reveal>
+        <div class="feat-art g"><svg><use href="#shield"/></svg><span class="fn">3</span></div>
+        <div><p class="kicker">Έλεγχος αλλεργιών</p><h2 class="h2">Κατάλληλα υλικά, κάθε φορά.</h2><p>Ο βοηθός συγκρίνει κάθε προϊόν με τα αλλεργιογόνα της ετικέτας του και με το προφίλ σας. Ό,τι δεν ταιριάζει αντικαθίσταται με κατάλληλη εναλλακτική και σημειώνεται καθαρά, ώστε να ξέρετε πάντα τι άλλαξε.</p></div>
+      </div>
+      <div class="feat rev" data-reveal>
+        <div class="feat-art t"><svg style="color:#b5542a"><use href="#plate"/></svg><span class="fn">4</span></div>
+        <div><p class="kicker">Απεριόριστες συνταγές</p><h2 class="h2">Από τον μουσακά μέχρι το pad thai.</h2><p>Ελληνική και διεθνής κουζίνα, γρήγορα φαγητά της εβδομάδας, γλυκά, τραπέζια γιορτών. Κάθε συνταγή προσαρμόζεται σε μερίδες, χρόνο και διατροφή, και έρχεται με έτοιμη λίστα υλικών από τα ράφια του καταστήματος.</p></div>
+      </div>
+      <div class="feat" data-reveal>
+        <div class="feat-art c"><svg><use href="#cam"/></svg><span class="fn">5</span></div>
+        <div><p class="kicker">Κάθε λίστα γίνεται καλάθι</p><h2 class="h2">Φωτογραφία, screenshot, Excel. Ό,τι είναι λίστα.</h2><p>Χειρόγραφο σημείωμα, μήνυμα από την οικογένεια, υπολογιστικό φύλλο, PDF ή κείμενο. Ο βοηθός αναγνωρίζει είδη και ποσότητες, τα αντιστοιχίζει σε προϊόντα και σας ρωτά μόνο όπου κάτι δεν είναι σαφές.</p></div>
+      </div>
+      <div class="feat rev" data-reveal>
+        <div class="feat-art b"><svg><use href="#bell"/></svg><span class="fn">6</span></div>
+        <div><p class="kicker">Προφίλ και ρυθμός κατανάλωσης</p><h2 class="h2">Δεν ξεχνάτε ποτέ ξανά τα βασικά.</h2><p>Από τις παραγγελίες σας ο βοηθός μαθαίνει κάθε πότε αγοράζετε γάλα, καφέ, απορρυπαντικό ή χαρτί κουζίνας. Όταν πλησιάζει η ώρα, σας θυμίζει να ελέγξετε αν τελειώνουν και τα προσθέτει με ένα κλικ.</p></div>
+      </div>
+      <div class="feat" data-reveal>
+        <div class="feat-art w"><svg><use href="#tub"/></svg><span class="fn">7</span></div>
+        <div><p class="kicker">Πληροφορίες προϊόντος</p><h2 class="h2">Η ετικέτα, σε μορφή συζήτησης.</h2><p>Συστατικά, αλλεργιογόνα, διατροφική αξία, προέλευση, διατήρηση, σύγκριση τιμής ανά κιλό. Απαντήσεις από τα επίσημα στοιχεία του προϊόντος, με σύνδεσμο στη σελίδα του.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft how">
+    <div class="wrap">
+      <h2 class="h1">Ο βοηθός προτείνει.<br><span class="mute">Ο πελάτης αποφασίζει.</span></h2>
+      <div class="how-grid">
+        <div class="hw" data-reveal><b>Τιμές πάντα σωστές</b><p>Τιμή και διαθεσιμότητα ελέγχονται ζωντανά από το κατάστημα τη στιγμή της απάντησης και ξανά τη στιγμή της προσθήκης.</p></div>
+        <div class="hw" data-reveal><b>Τίποτα χωρίς έγκριση</b><p>Κάθε αλλαγή και κάθε αντικατάσταση είναι πρόταση. Το καλάθι το εγκρίνει πάντα ο πελάτης.</p></div>
+        <div class="hw" data-reveal><b>Στα ελληνικά, σωστά</b><p>Καταλαβαίνει «μια χούφτα», «κανά δυο», «το γάλα το καλό». Ελληνικές συνταγές, ελληνικά προϊόντα.</p></div>
+        <div class="hw" data-reveal><b>Στο site και στην εφαρμογή</b><p>Στη γραμμή αναζήτησης, στη σελίδα συνταγών και στο καλάθι. Όπου βρίσκεται ο πελάτης.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band final tomato"><div class="wrap c"><h2 class="display sm">Δείτε το στο δικό σας κατάστημα.</h2><div class="cta c"><a class="btn btn-w" href="#epikoinonia">Ζητήστε demo</a></div></div></section>
+</article>
+
+<!-- ============================== RETAILERS ============================== -->
+<article class="page" id="p-souper-market" hidden data-title="Για σούπερ μάρκετ · Kalaro">
+  <section class="sub-hero band">
+    <div class="wrap">
+      <p class="kicker">Για σούπερ μάρκετ</p>
+      <h1 class="display">Ο λόγος που οι πελάτες<br><span class="mute">θα ψωνίζουν από εσάς.</span></h1>
+      <p class="lead">Δώστε στους πελάτες σας έναν βοηθό που φτιάχνει ολόκληρα καλάθια, θυμάται τι τους τελειώνει και τους φέρνει πίσω κάθε εβδομάδα. Με το δικό σας σήμα.</p>
+      <div class="cta"><a class="btn btn-p" href="#epikoinonia">Ζητήστε demo</a></div>
+    </div>
+  </section>
+
+  <section class="band ben">
+    <div class="wrap ben-grid">
+      <div class="bn t" data-reveal><svg class="bn-art"><use href="#tomato"/></svg><h3>Ολόκληρα καλάθια, όχι μεμονωμένα προϊόντα</h3><p>Συνταγές, εβδομαδιαία πλάνα και λίστες γίνονται καλάθι με ένα κλικ, από τα δικά σας ράφια.</p></div>
+      <div class="bn l" data-reveal><svg class="bn-art"><use href="#lemon"/></svg><h3>Πελάτες που επιστρέφουν</h3><p>Οι υπενθυμίσεις για τα βασικά φέρνουν τον πελάτη πίσω στο κατάστημά σας τη σωστή στιγμή.</p></div>
+      <div class="bn o" data-reveal><svg class="bn-art"><use href="#olive"/></svg><h3>Γνώση του πελάτη</h3><p>Ανώνυμες τάσεις για το τι ζητούν οι πελάτες σας: συνταγές, είδη διατροφής, προϊόντα που λείπουν.</p></div>
+    </div>
+  </section>
+
+  <section class="band dark dash">
+    <div class="wrap dash-grid">
+      <div>
+        <p class="kicker">Πίνακας ελέγχου</p>
+        <h2 class="h1">Δείτε τι ζητούν οι πελάτες σας. Σε πραγματικό χρόνο.</h2>
+        <p class="lead">Συνομιλίες, καλάθια από συνταγές, υπενθυμίσεις που έγιναν παραγγελία, αναζητήσεις χωρίς αποτέλεσμα. Όλα σε έναν πίνακα, χωρίς προσωπικά δεδομένα.</p>
+      </div>
+      <div class="dboard" id="dboard">
+        <div class="db-top"><b>Kalaro Insights</b><span>Τελευταίες 7 ημέρες</span></div>
+        <div class="db-kpis">
+          <div><small>Συνομιλίες</small><b>12.480</b></div>
+          <div><small>Καλάθια από βοηθό</small><b>3.215</b></div>
+          <div><small>Υπενθυμίσεις → παραγγελία</small><b>1.042</b></div>
+        </div>
+        <p class="db-l">Πιο δημοφιλή αιτήματα</p>
+        <div class="db-bars">
+          <div><span>Καλάθι με budget</span><i style="--w:92%"></i></div>
+          <div><span>Συνταγή σε καλάθι</span><i style="--w:78%"></i></div>
+          <div><span>Λίστα από φωτογραφία</span><i style="--w:55%"></i></div>
+          <div><span>Πλάνο διατροφής</span><i style="--w:41%"></i></div>
+          <div><span>Ερώτηση προϊόντος</span><i style="--w:33%"></i></div>
+        </div>
+        <p class="sample-note">Ενδεικτικά δεδομένα.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band integ">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Ενσωμάτωση</p>
+        <h2 class="h1">Τρία βήματα μέχρι το πρώτο καλάθι.</h2>
+      </div>
+      <div class="tl" id="tl">
+        <div class="tl-line"><i id="tlFill"></i></div>
+        <div class="tl-step"><b>Βήμα 1</b><h3>Σύνδεση καταλόγου</h3><p>Προϊόντα, τιμές, προσφορές, διαθεσιμότητα και διατροφικά στοιχεία από τα συστήματά σας.</p></div>
+        <div class="tl-step"><b>Βήμα 2</b><h3>Προσαρμογή</h3><p>Σήμα, χρώματα, όνομα βοηθού, κατηγορίες και κανόνες του καταστήματος.</p></div>
+        <div class="tl-step"><b>Βήμα 3</b><h3>Ενεργοποίηση</h3><p>Widget στο site με μία γραμμή κώδικα και SDK για τις εφαρμογές iOS και Android.</p></div>
+      </div>
+      <div class="plat-grid">
+        <div class="plat" data-reveal><b>Shopify</b><p>Έτοιμη σύνδεση</p></div>
+        <div class="plat" data-reveal><b>Adobe Commerce</b><p>Έτοιμη σύνδεση</p></div>
+        <div class="plat" data-reveal><b>commercetools</b><p>Έτοιμη σύνδεση</p></div>
+        <div class="plat" data-reveal><b>SAP Commerce Cloud</b><p>Έτοιμη σύνδεση</p></div>
+        <div class="plat" data-reveal><b>Δική σας πλατφόρμα</b><p>Μέσω REST API</p></div>
+      </div>
+      <div class="code" data-reveal>
+        <div class="code-h"><span>Ενσωμάτωση στο site</span><button class="btn btn-g sm" id="copyCode" type="button">Αντιγραφή</button></div>
+        <pre><code id="codeTxt">&lt;script src="/kalaro/widget.js" data-store="ΤΟ_ΚΑΤΑΣΤΗΜΑ_ΣΑΣ" async&gt;&lt;/script&gt;</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft faq">
+    <div class="wrap narrow">
+      <h2 class="h1">Συχνές ερωτήσεις</h2>
+      <details><summary>Πόσο γρήγορα μπορούμε να ξεκινήσουμε;</summary><p>Μόλις συνδεθεί ο κατάλογος, ο βοηθός είναι έτοιμος. Ο χρόνος εξαρτάται κυρίως από την πλατφόρμα σας και την ποιότητα των δεδομένων προϊόντων. Θα σας δώσουμε ακριβές χρονοδιάγραμμα μετά το demo.</p></details>
+      <details><summary>Λειτουργεί με το δικό μας σήμα;</summary><p>Ναι. Όνομα, χρώματα, εικονίδιο και τόνος φωνής του βοηθού προσαρμόζονται στο brand σας. Μπορεί επίσης να εμφανίζεται ως «powered by Kalaro».</p></details>
+      <details><summary>Τι γίνεται με τα φρέσκα και τα προϊόντα με βάρος;</summary><p>Ο βοηθός προτείνει ποσότητα σε κιλά ή τεμάχια και δείχνει εκτίμηση τιμής, που οριστικοποιείται κατά τη ζύγιση, όπως ακριβώς γίνεται και σήμερα στο e-shop σας.</p></details>
+      <details><summary>Ποιος έχει τα δεδομένα των πελατών;</summary><p>Εσείς. Το Kalaro τα επεξεργάζεται για λογαριασμό σας, μέσα στην Ευρωπαϊκή Ένωση, και δεν τα χρησιμοποιεί για κανέναν άλλο σκοπό.</p></details>
+      <details><summary>Πώς χρεώνεται;</summary><p>Με μηνιαία συνδρομή ανάλογα με τον όγκο των online παραγγελιών σας. Ζητήστε προσφορά και θα σας στείλουμε πρόταση προσαρμοσμένη στο κατάστημά σας.</p></details>
+    </div>
+  </section>
+
+  <section class="band final tomato"><div class="wrap c"><h2 class="display sm">Ας το δούμε στο δικό σας e-shop.</h2><div class="cta c"><a class="btn btn-w" href="#epikoinonia">Ζητήστε demo</a><a class="btn btn-gw" href="#epikoinonia">Ζητήστε προσφορά</a></div></div></section>
+</article>
+
+<!-- ============================== SAFETY ============================== -->
+<article class="page" id="p-asfaleia" hidden data-title="Ασφάλεια · Kalaro">
+  <section class="sub-hero band dark">
+    <div class="wrap">
+      <p class="kicker">Ασφάλεια και απόρρητο</p>
+      <h1 class="display">Φτιαγμένο για να<br><span class="mute">το εμπιστεύεστε.</span></h1>
+      <p class="lead">Ένας βοηθός που ξέρει τις αλλεργίες σας και τι αγοράζετε πρέπει να είναι ακριβής και διακριτικός. Αυτό το Kalaro το παίρνει πολύ σοβαρά.</p>
+    </div>
+  </section>
+
+  <section class="band safe">
+    <div class="wrap">
+      <div class="safe-grid">
+        <div class="sf" data-reveal><h3>Αλλεργιογόνα από την ετικέτα</h3><p>Οι πληροφορίες για αλλεργιογόνα και συστατικά προέρχονται αυτολεξεί από τα επίσημα στοιχεία του προϊόντος. Αν κάποια πληροφορία λείπει, ο βοηθός το λέει καθαρά.</p></div>
+        <div class="sf" data-reveal><h3>Τιμές από το κατάστημα</h3><p>Τιμές, προσφορές και διαθεσιμότητα έρχονται πάντα ζωντανά από το σύστημα του καταστήματος. Ποτέ από εκτίμηση.</p></div>
+        <div class="sf" data-reveal><h3>Ο πελάτης ελέγχει το προφίλ</h3><p>Βλέπει τι έχει μάθει ο βοηθός, διορθώνει, παγώνει τη μάθηση ή διαγράφει το προφίλ με ένα κλικ.</p></div>
+        <div class="sf" data-reveal><h3>Δεδομένα μέσα στην ΕΕ</h3><p>Επεξεργασία μέσα στην Ευρωπαϊκή Ένωση, σύμφωνα με τον GDPR. Οι πληροφορίες υγείας, όπως οι αλλεργίες, αποθηκεύονται μόνο με ρητή συγκατάθεση.</p></div>
+        <div class="sf" data-reveal><h3>Χωρίς πώληση δεδομένων</h3><p>Τα δεδομένα δεν πωλούνται, δεν μοιράζονται με άλλα καταστήματα και δεν χρησιμοποιούνται για εκπαίδευση μοντέλων.</p></div>
+        <div class="sf" data-reveal><h3>Διαφάνεια</h3><p>Ο πελάτης ξέρει πάντα ότι μιλά με ψηφιακό βοηθό AI, και κάθε συνταγή που δημιουργεί ο βοηθός φέρει σχετική ένδειξη.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft filter-demo">
+    <div class="wrap fd-grid">
+      <div>
+        <p class="kicker">Υπεύθυνες απαντήσεις</p>
+        <h2 class="h1">Γεγονότα, όχι υπερβολές.</h2>
+        <p class="lead">Ο βοηθός περιγράφει τα προϊόντα με τα πραγματικά τους στοιχεία. Αόριστες υποσχέσεις και ισχυρισμοί που δεν τεκμηριώνονται μένουν έξω.</p>
+      </div>
+      <div class="fd-card" id="fdCard">
+        <p class="fd-l">Όχι έτσι</p>
+        <p class="fd-t">Ένα <mark>υγιεινό</mark>, <mark>detox</mark> γιαούρτι, πραγματικό <mark>superfood</mark>.</p>
+        <p class="fd-l">Αλλά έτσι</p>
+        <p class="fd-t ok">Γιαούρτι στραγγιστό 2%: 9 g πρωτεΐνη και 3,5 g σάκχαρα ανά 100 g.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band final dark"><div class="wrap c"><h2 class="display sm">Ερωτήσεις για ασφάλεια ή GDPR;</h2><div class="cta c"><a class="btn btn-p" href="#epikoinonia">Μιλήστε μαζί μας</a></div></div></section>
+</article>
+
+<!-- ============================== ABOUT ============================== -->
+<article class="page" id="p-etaireia" hidden data-title="Εταιρεία · Kalaro">
+  <section class="sub-hero band">
+    <div class="wrap about-hero">
+      <div>
+        <p class="kicker">Εταιρεία</p>
+        <h1 class="display">Kalaro.<br><span class="mute">Από το καλάθι, και από το «καλάρω».</span></h1>
+        <p class="lead">Οι ψαράδες καλάρουν τα δίχτυα: τα ρίχνουν και τα μαζεύουν όλα μαζί. Αυτό κάνει και το Kalaro με τα ψώνια σας. Μαζεύει ό,τι χρειάζεστε σε ένα καλάθι.</p>
+      </div>
+      <div class="about-art" aria-hidden="true">
+        <svg class="aa1"><use href="#tomato"/></svg><svg class="aa2"><use href="#lemon"/></svg><svg class="aa3"><use href="#olive"/></svg><svg class="aa4"><use href="#basil"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark mission">
+    <div class="wrap narrow">
+      <p class="huge" data-split>Πιστεύουμε ότι κανείς δεν πρέπει να χάνει μία ώρα την εβδομάδα για να φτιάξει λίστα, να ψάξει συνταγή και να υπολογίσει τι χωράει στο budget.</p>
+    </div>
+  </section>
+
+  <section class="band beliefs">
+    <div class="wrap">
+      <h2 class="h1">Πώς σκεφτόμαστε.</h2>
+      <div class="bel-list">
+        <div class="bel" data-reveal><h3>Ο άνθρωπος αποφασίζει.</h3><p>Ο βοηθός προτείνει, συντάσσει και θυμίζει. Το καλάθι το εγκρίνει πάντα ο πελάτης.</p></div>
+        <div class="bel" data-reveal><h3>Η ακρίβεια πάνω απ' όλα.</h3><p>Τιμές από το κατάστημα, αλλεργιογόνα από την ετικέτα. Σε όσα μετράνε, δεν μαντεύουμε ποτέ.</p></div>
+        <div class="bel" data-reveal><h3>Ελληνική κουζίνα στην καρδιά.</h3><p>Ελληνικές συνταγές, ελληνικά προϊόντα, ελληνική γλώσσα. Και όλη η υπόλοιπη κουζίνα του κόσμου.</p></div>
+        <div class="bel" data-reveal><h3>Τα δεδομένα σας είναι δικά σας.</h3><p>Στην ΕΕ, με διαφάνεια, χωρίς πώληση και χωρίς εκπαίδευση μοντέλων.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft">
+    <div class="wrap narrow c">
+      <h2 class="h1">Θέλετε να δουλέψουμε μαζί;</h2>
+      <p class="lead">Συνεργαζόμαστε με σούπερ μάρκετ, πλατφόρμες e-commerce και ομάδες προϊόντος.</p>
+      <div class="cta c"><a class="btn btn-p" href="#epikoinonia">Επικοινωνήστε μαζί μας</a></div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================== CONTACT ============================== -->
+<article class="page" id="p-epikoinonia" hidden data-title="Επικοινωνία · Kalaro">
+  <section class="band contact">
+    <div class="wrap ct-grid">
+      <div>
+        <p class="kicker">Επικοινωνία</p>
+        <h1 class="display sm">Ας δούμε το Kalaro στο δικό σας e-shop.</h1>
+        <p class="lead">Πείτε μας λίγα λόγια για το κατάστημά σας. Θα ετοιμάσουμε demo με προϊόντα από τον δικό σας κατάλογο.</p>
+        <ul class="ticks">
+          <li><svg><use href="#check"/></svg>Demo 30 λεπτών με τον κατάλογό σας</li>
+          <li><svg><use href="#check"/></svg>Τεχνική αξιολόγηση της πλατφόρμας σας</li>
+          <li><svg><use href="#check"/></svg>Προσφορά προσαρμοσμένη στον όγκο σας</li>
+        </ul>
+      </div>
+      <form class="form" id="ctForm" novalidate>
+        <div class="frow">
+          <div class="fld"><label for="cName">Ονοματεπώνυμο</label><input id="cName" name="name" required autocomplete="name"></div>
+          <div class="fld"><label for="cEmail">Email εργασίας</label><input id="cEmail" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="frow">
+          <div class="fld"><label for="cCo">Εταιρεία</label><input id="cCo" name="company" required autocomplete="organization"></div>
+          <div class="fld"><label for="cRole">Είστε</label>
+            <select id="cRole" name="role"><option>Σούπερ μάρκετ</option><option>Πλατφόρμα e-commerce</option><option>Γραφείο ανάπτυξης</option><option>Άλλο</option></select></div>
+        </div>
+        <div class="fld"><label for="cMsg">Τι θα θέλατε να δείτε;</label><textarea id="cMsg" name="msg" rows="4"></textarea></div>
+        <label class="chk"><input type="checkbox" id="cOk" required><span>Συμφωνώ με την επεξεργασία των στοιχείων μου για να λάβω απάντηση, όπως περιγράφεται στην <a href="#nomika">πολιτική απορρήτου</a>.</span></label>
+        <p class="err" id="ctErr" hidden>Συμπληρώστε όνομα, έγκυρο email, εταιρεία και αποδεχτείτε την πολιτική.</p>
+        <button class="btn btn-p" type="submit" id="ctSend">Αποστολή αιτήματος</button>
+        <div class="done" id="ctDone" hidden>
+          <svg><use href="#check"/></svg>
+          <div><b id="ctDoneT">Ευχαριστούμε!</b><p id="ctDoneP">Θα επικοινωνήσουμε μαζί σας σύντομα.</p><button type="button" class="btn btn-g sm" id="ctCopy" hidden>Αντιγραφή αιτήματος</button></div>
+        </div>
+      </form>
+    </div>
+  </section>
+</article>
+
+<!-- ============================== LEGAL ============================== -->
+<article class="page" id="p-nomika" hidden data-title="Νομικά · Kalaro">
+  <section class="band legal">
+    <div class="wrap narrow">
+      <p class="kicker">Νομικά</p>
+      <h1 class="display sm">Απόρρητο, cookies και όροι</h1>
+      <h2 class="h3">Πολιτική απορρήτου</h2>
+      <p>Συλλέγουμε μόνο όσα στοιχεία μάς δίνετε στη φόρμα επικοινωνίας (όνομα, email εργασίας, εταιρεία, ρόλο, μήνυμα) για να απαντήσουμε στο αίτημά σας. Νομική βάση είναι η συγκατάθεσή σας και τα προσυμβατικά μέτρα. Δεν πωλούμε και δεν μοιραζόμαστε τα στοιχεία σας με τρίτους για διαφήμιση. Τα διατηρούμε όσο χρειάζεται για την επικοινωνία και το πολύ 24 μήνες.</p>
+      <p>Έχετε δικαίωμα πρόσβασης, διόρθωσης, διαγραφής, περιορισμού, φορητότητας και εναντίωσης, καθώς και δικαίωμα καταγγελίας στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα.</p>
+      <h2 class="h3">Ο βοηθός στα e-shop</h2>
+      <p>Όταν το Kalaro λειτουργεί στο e-shop ενός καταστήματος, το κατάστημα είναι υπεύθυνος επεξεργασίας και το Kalaro εκτελών την επεξεργασία. Το προφίλ του πελάτη (προτιμήσεις, ρυθμός αγορών) χρησιμοποιείται μόνο για τις προτάσεις και τις υπενθυμίσεις του βοηθού. Πληροφορίες για αλλεργίες, δυσανεξίες ή είδος διατροφής αποθηκεύονται μόνο με ρητή συγκατάθεση. Ο πελάτης μπορεί να δει, να διορθώσει ή να διαγράψει το προφίλ του ανά πάσα στιγμή. Τα δεδομένα δεν επαναχρησιμοποιούνται σε άλλα καταστήματα και δεν χρησιμοποιούνται για εκπαίδευση μοντέλων. Η επεξεργασία γίνεται μέσα στην Ευρωπαϊκή Ένωση.</p>
+      <h2 class="h3">Cookies</h2>
+      <p>Αυτός ο ιστότοπος δεν χρησιμοποιεί cookies διαφήμισης ή παρακολούθησης. Μόνο τα απολύτως απαραίτητα για τη λειτουργία του.</p>
+      <h2 class="h3">Δήλωση AI</h2>
+      <p>Ο βοηθός Kalaro είναι σύστημα τεχνητής νοημοσύνης. Στη συνομιλία εμφανίζεται πάντα η ένδειξη «Μιλάτε με ψηφιακό βοηθό AI». Οι πληροφορίες για αλλεργιογόνα προέρχονται από τα δεδομένα του προϊόντος· υπερισχύει πάντα η ετικέτα της συσκευασίας. Τα διατροφικά πλάνα είναι γενικές προτάσεις και δεν αποτελούν ιατρική ή διαιτολογική συμβουλή.</p>
+      <h2 class="h3">Όροι χρήσης</h2>
+      <p>Το περιεχόμενο του ιστότοπου παρέχεται για ενημέρωση. Οι τιμές στα παραδείγματα είναι ενδεικτικές. Τα σήματα τρίτων ανήκουν στους κατόχους τους.</p>
+    </div>
+  </section>
+</article>
+
+<!-- ============================== 404 ============================== -->
+<article class="page" id="p-404" hidden data-title="Δεν βρέθηκε · Kalaro">
+  <section class="band nf"><div class="wrap c"><svg class="nf-art"><use href="#lemon"/></svg><h1 class="display sm">Αυτό το ράφι είναι άδειο.</h1><p class="lead">Η σελίδα που ψάχνετε δεν υπάρχει.</p><div class="cta c"><a class="btn btn-p" href="#home">Στην αρχική</a></div></div></section>
+</article>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="#home"><svg><use href="#logo"/></svg><span>kalaro</span></a>
+      <p>Ο AI βοηθός για τα ψώνια του σούπερ μάρκετ.</p>
+    </div>
+    <div class="foot-cols">
+      <div><h4>Προϊόν</h4><a href="#leitourgies">Λειτουργίες</a><a href="#leitourgies">Δοκιμάστε το</a><a href="#asfaleia">Ασφάλεια</a></div>
+      <div><h4>Για επιχειρήσεις</h4><a href="#souper-market">Για σούπερ μάρκετ</a><a href="#souper-market">Ενσωμάτωση</a><a href="#epikoinonia">Ζητήστε προσφορά</a></div>
+      <div><h4>Εταιρεία</h4><a href="#etaireia">Σχετικά</a><a href="#epikoinonia">Επικοινωνία</a></div>
+      <div><h4>Νομικά</h4><a href="#nomika">Απόρρητο</a><a href="#nomika">Cookies</a><a href="#nomika">Δήλωση AI</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 Kalaro</span><span>Επεξεργασία δεδομένων εντός ΕΕ</span></div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#ctForm input,#ctForm textarea,#ctForm select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
